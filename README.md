@@ -13,7 +13,3 @@ I'm **Kajetan**, fullstack developer based in Poland. Obssesed with clean code a
 - **Design:** Figma, Photoshop
 
 ---
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,java,spring,postgres,supabase,figma" />
-</p>
